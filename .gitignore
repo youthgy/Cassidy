@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+_site/
+
+# Local video originals; the website uses the smaller MP4 copies.
+media/*.mov
+media/*.MOV
