@@ -1,0 +1,632 @@
+{
+  "version": 1,
+  "siteTitle": "Cassidy — Personal Archive",
+  "pages": {
+    "music": {
+      "no": "01",
+      "kicker": "01 / SOUND & STAGE",
+      "title": "MUSIC",
+      "desc": "Music has been part of my life since my first piano lessons. Over time, it led me to musical theatre, and to discovering how much happens both onstage and behind the scenes.",
+      "color": "#3157ff",
+      "short": "Piano, musical theatre, and finding pieces of myself in every story.",
+      "phases": [
+        [
+          "Before 5",
+          "THE FIRST NOTES",
+          "My first steps into music began with piano lessons. These early pieces are little records of what I was learning and enjoying at the time."
+        ],
+        [
+          "Growing up",
+          "KEEPING THE MUSIC",
+          "As I grew older, musical theatre became another part of my world. I started finding stories and songs that stayed with me long after the show was over."
+        ],
+        [
+          "Now",
+          "BEHIND THE CURTAIN",
+          "Being part of school productions let me explore more than performing. From content and publicity to stage management, I began to appreciate the teamwork and small details that help a show come together."
+        ]
+      ]
+    },
+    "visual": {
+      "no": "02",
+      "kicker": "02 / MAKING & SEEING",
+      "title": "VISUAL ART",
+      "desc": "Visual arts is my space for visual expression and creative experiments. I started with drawing, then gradually found more ways to express what I feel and imagine, through collage, video editing, makeup and cosplay.",
+      "color": "#ff6a35",
+      "short": "From childhood drawings to collage, video edits, photography and cosplay, each medium lets me express something a little differently.",
+      "phases": [
+        [
+          "Early years",
+          "DRAWING THINGS",
+          "I have been drawing for as long as I can remember. Looking back at these early works, I can see what caught my attention before I knew how to explain it in words."
+        ],
+        [
+          "Exploration",
+          "TRYING NEW FORMS",
+          "I gradually started trying things beyond drawing: taking photos, putting images together, playing with layouts and learning how much a small change can affect the feeling of a piece."
+        ],
+        [
+          "Now",
+          "MAKING & REMAKING",
+          "These days, I move between video editing, collage, design, photography, makeup and cosplay. Sometimes I start with a character or a song; sometimes I just want to see if I can turn a feeling into an image."
+        ]
+      ]
+    },
+    "bridge": {
+      "no": "03",
+      "kicker": "03 / STRATEGY & PEOPLE",
+      "title": "BRIDGE",
+      "desc": "Bridge has been part of my life for years. It has taken me from learning the rules as a child to competing with partners and teammates, and eventually helping younger players find their way into the game.",
+      "color": "#d9f43b",
+      "short": "Learning, competing, trusting a partner, and passing the game on to younger players.",
+      "phases": [
+        [
+          "First lessons",
+          "LEARNING THE GAME",
+          "These are some of my earliest memories of bridge. At first, I was simply learning how the game worked, one hand at a time."
+        ],
+        [
+          "Competitions",
+          "PLAYING AS A TEAM",
+          "Competitions taught me that bridge is never just about the cards in front of me. It is also about communication, trust, and learning to think together with a partner."
+        ],
+        [
+          "Teaching",
+          "PASSING IT ON",
+          "Later, I had the chance to help teach younger players. Preparing lessons and seeing them improve made me understand the game from a different perspective."
+        ]
+      ]
+    },
+    "environment": {
+      "no": "04",
+      "kicker": "04 / NATURE & ACTION",
+      "title": "ENVIRONMENT",
+      "desc": "My interest in the environment began with small things I noticed in nature, especially during visits to Shuiyue Bay. Over time, that curiosity grew into drawings, volunteering and projects that helped me think about how people relate to the natural world.",
+      "color": "#171717",
+      "short": "Nature observations, environmental art, volunteering and projects that grew from my curiosity.",
+      "phases": [
+        [
+          "Early observations",
+          "NOTICING NATURE",
+          "Some of my earliest memories are of visiting Shuiyue Bay and looking closely at the plants around me. I did not know much about ecology then; I just liked noticing how things grew and changed."
+        ],
+        [
+          "Growing awareness",
+          "ASKING QUESTIONS",
+          "I began using drawings to explore environmental ideas. They were not answers to big questions, but a way to pay closer attention and start asking my own."
+        ],
+        [
+          "Current work",
+          "ACTION & PROJECTS",
+          "As I learned more, I wanted to do more than observe. These experiences include environmental volunteering and projects through which I have tried to turn concern into something practical."
+        ]
+      ]
+    },
+    "research": {
+      "no": "05",
+      "kicker": "05 / INQUIRY",
+      "title": "RESEARCH & PROJECTS",
+      "desc": "I am interested in how technology works in people’s everyday lives. These projects let me explore questions in HCI, AI and engineering, and learn by moving between research, testing and making.",
+      "color": "#3157ff",
+      "short": "HCI research, AI-related ideas, and STEM projects I have explored with different teams.",
+      "phases": [
+        [
+          "Research",
+          "PAPERS & STUDIES",
+          "A place for the questions I have explored through research, including human-computer interaction and how people experience technology."
+        ],
+        [
+          "Projects",
+          "STEM & HCI",
+          "A collection of projects that began with a problem or an idea, then developed through research, building, testing and revision."
+        ]
+      ]
+    },
+    "community": {
+      "no": "06",
+      "kicker": "06 / CONTRIBUTION",
+      "title": "COMMUNITY & SERVICE",
+      "desc": "Some of the most meaningful things I have done have involved showing up for other people over time. This page brings together the communities I have been part of and the people who have made that work matter.",
+      "color": "#ff6a35",
+      "short": "Long-term volunteering, shared work, and the people and communities behind it.",
+      "phases": [
+        [
+          "Long-term work",
+          "LITTLE BEE & HEART TO HEART",
+          "Little Bee and Heart to Heart have both been part of my life for many years. This section holds some of the people, visits and moments I want to remember."
+        ],
+        [
+          "Community",
+          "OTHER SERVICE",
+          "A record of other ways I have taken part in my community, including Teach Future China and Roots & Shoots."
+        ]
+      ]
+    }
+  },
+  "textOverrides": {
+    "home.kicker": "A COLLECTION IN PROGRESS",
+    "home.title": "SOMEWHERE<br>IN BETWEEN.",
+    "home.intro": "A collection of places I've been, things I've made, and stories that have shaped me along the way.",
+    "home.galleryTitle": "Four ways in",
+    "tile.music.kicker": "01 / SOUND &amp; STAGE",
+    "tile.music.title": "MUSIC",
+    "tile.music.desc": "Piano, musical theatre, and finding pieces of myself in every story.",
+    "tile.visual.kicker": "02 / MAKING &amp; SEEING",
+    "tile.visual.title": "VISUAL Expression",
+    "tile.visual.desc": "From childhood drawings to collage, video edits, photography and cosplay, each medium lets me express something a little differently.",
+    "tile.bridge.kicker": "03 / STRATEGY &amp; PEOPLE",
+    "tile.bridge.title": "BRIDGE",
+    "tile.bridge.desc": "Learning, competing, trusting a partner, and passing the game on to younger players.",
+    "tile.environment.kicker": "04 / NATURE &amp; ACTION",
+    "tile.environment.title": "ENVIRONMENT",
+    "tile.environment.desc": "Nature observations, environmental art, volunteering and projects that grew from my curiosity.",
+    "home.moreTitle": "More to explore",
+    "home.moreNote": "WORK &amp; CONTRIBUTIONS",
+    "home.footerLeft": "STILL BECOMING · 2026",
+    "home.footerRight": "BUILT TO KEEP GROWING ↗",
+    "page.music.kicker": "01 / SOUND &amp; STAGE",
+    "page.music.title": "MUSIC",
+    "page.music.desc": "A timeline of music in my life — from early piano lessons to musical theatre, performance and production.",
+    "phase.music.0.label": "Mini Cassidy",
+    "phase.music.0.title": "THE FIRST NOTES",
+    "phase.music.0.desc": "The first traces of music.",
+    "phase.music.1.label": "Growing up",
+    "phase.music.1.title": "KEEPING THE MUSIC",
+    "phase.music.1.desc": "Piano recordings, musical theatre discoveries and the interests that stayed.",
+    "phase.music.2.label": "Present Day",
+    "phase.music.2.title": "BEHIND THE CURTAIN",
+    "phase.music.2.desc": "Musical theatre, SSBS Musical, Come From Away and the work that happens onstage and backstage.",
+    "page.visual.kicker": "02 / MAKING &amp; SEEING",
+    "page.visual.title": "VISUAL Expression",
+    "page.visual.desc": "<p data-pm-slice=\"1 1 []\" style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\"><span style=\"color: rgb(216, 205, 229); background-color: rgb(48, 38, 83);\">My journey started with drawing when I was little. Overtime, I began exploring different ways to express myself through images, from illustration and collage to video editing, makeup, and cosplay. Each medium gives me a different way to experiment with ideas, explore emotions, and turn things I feel or imagine into something visual.</span></p>",
+    "phase.visual.0.label": "Early years",
+    "phase.visual.0.title": "DRAWING THINGS",
+    "phase.visual.0.desc": "Early drawings and the first ways I tried to record what I noticed.",
+    "phase.visual.1.label": "Exploration",
+    "phase.visual.1.title": "TRYING NEW FORMS",
+    "phase.visual.1.desc": "Collages, visual experiments and learning by making.",
+    "phase.visual.2.label": "Now",
+    "phase.visual.2.title": "MAKING &amp; REMAKING",
+    "phase.visual.2.desc": "Video edits, design, cosplay, photography and visual storytelling.",
+    "page.environment.kicker": "04 / NATURE &amp; ACTION",
+    "page.environment.title": "ENVIRONMENT",
+    "page.environment.desc": "From childhood observations of plants and nature to environmental art, community action and projects.",
+    "phase.environment.0.label": "Early observations",
+    "phase.environment.0.title": "NOTICING NATURE",
+    "phase.environment.0.desc": "Nature memories, visits to Shuiyue Bay and early curiosity about plants.",
+    "phase.environment.1.label": "Growing awareness",
+    "phase.environment.1.title": "ASKING QUESTIONS",
+    "phase.environment.1.desc": "Environmental-themed drawings and photography, and the questions that began to take shape.",
+    "phase.environment.2.label": "Current work",
+    "phase.environment.2.title": "ACTION &amp; PROJECTS",
+    "phase.environment.2.desc": "Environmental volunteering, projects and attempts to turn concern into practical work.",
+    "page.kicker": "",
+    "page.title": "",
+    "page.desc": "",
+    "page.bridge.kicker": "03 / STRATEGY &amp; PEOPLE",
+    "page.bridge.title": "BRIDGE",
+    "page.bridge.desc": "A long-running part of my life, moving between learning the game, competing with a team and helping others learn it.",
+    "phase.bridge.0.label": "Leaner",
+    "phase.bridge.0.title": "LEARNING THE GAME",
+    "phase.bridge.0.desc": "Early bridge memories and the beginning of a long-term interest.",
+    "phase.bridge.1.label": "Competitor",
+    "phase.bridge.1.title": "PLAYING AS A TEAM",
+    "phase.bridge.1.desc": "Competitions, partnership, team strategy and the lessons of playing together.",
+    "phase.bridge.2.label": "Tutor",
+    "phase.bridge.2.title": "PASSING IT ON",
+    "phase.bridge.2.desc": "Teaching, lesson preparation, mentoring and helping younger players progress.",
+    "page.research.kicker": "05 / INQUIRY",
+    "page.research.title": "RESEARCH &amp; PROJECTS",
+    "page.research.desc": "I am interested in how technology works in people’s everyday lives. These projects let me explore questions in HCI, AI and engineering, and learn by moving between research, testing and making.",
+    "phase.research.0.label": "Research",
+    "phase.research.0.title": "PAPERS &amp; STUDIES",
+    "phase.research.0.desc": "A place for the questions I have explored through research, including human-computer interaction and how people experience technology.",
+    "phase.research.1.label": "Projects",
+    "phase.research.1.title": "STEM &amp; HCI",
+    "phase.research.1.desc": "A collection of projects that began with a problem or an idea, then developed through research, building, testing and revision."
+  },
+  "media": [
+    {
+      "id": 2,
+      "page": "music",
+      "phase": 0,
+      "title": "Age 4, playing piano with Grandma",
+      "name": "IMG_4378.mp4",
+      "type": "video/mp4",
+      "src": "media/item-2-IMG_4378.mp4"
+    },
+    {
+      "id": 3,
+      "page": "visual",
+      "phase": 0,
+      "title": "2017.10.14",
+      "name": "IMG_0472.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-3-IMG_0472.JPG"
+    },
+    {
+      "id": 4,
+      "page": "visual",
+      "phase": 0,
+      "title": "2018.5.6",
+      "name": "IMG_6820.jpg",
+      "type": "image/jpeg",
+      "src": "media/item-4-IMG_6820.jpg"
+    },
+    {
+      "id": 7,
+      "page": "visual",
+      "phase": 0,
+      "title": "2017.10.21",
+      "name": "IMG_0470.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-7-IMG_0470.JPG"
+    },
+    {
+      "id": 8,
+      "page": "visual",
+      "phase": 0,
+      "title": "2018.3.31",
+      "name": "IMG_5511.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-8-IMG_5511.JPG"
+    },
+    {
+      "id": 9,
+      "page": "visual",
+      "phase": 1,
+      "title": "2021.6.12 Katniss (collage)",
+      "name": "IMG_1016.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-9-IMG_1016.JPG"
+    },
+    {
+      "id": 11,
+      "page": "visual",
+      "phase": 1,
+      "title": "2025.5.6",
+      "name": "IMG_8771.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-11-IMG_8771.JPG"
+    },
+    {
+      "id": 12,
+      "page": "visual",
+      "phase": 1,
+      "title": "2023.11.23 Winchesters (collage)",
+      "name": "IMG_8076.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-12-IMG_8076.JPG"
+    },
+    {
+      "id": 14,
+      "page": "visual",
+      "phase": 2,
+      "title": "2026.8.28 cosplay as Eleven",
+      "name": "截屏2026-12-24 14.50.13.png",
+      "type": "image/png",
+      "src": "media/item-14-2026-12-24-14.50.13.png"
+    },
+    {
+      "id": 15,
+      "page": "visual",
+      "phase": 2,
+      "title": "2025.8.22 cosplay as Natasha Romanoff",
+      "name": "Natasha Romanoff.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-15-Natasha-Romanoff.JPG"
+    },
+    {
+      "id": 16,
+      "page": "visual",
+      "phase": 2,
+      "title": "2026.3.14 cosplay as Castiel",
+      "name": "Castiel.jpg",
+      "type": "image/jpeg",
+      "src": "media/item-16-Castiel.jpg"
+    },
+    {
+      "id": 17,
+      "page": "visual",
+      "phase": 2,
+      "title": "WandaVision / Will We Become Stars (video editing)",
+      "name": "【幻红】Will We Become Stars.mp4",
+      "type": "video/mp4",
+      "src": "media/item-17-Will-We-Become-Stars.mp4"
+    },
+    {
+      "id": 18,
+      "page": "visual",
+      "phase": 2,
+      "title": "Hamilton & Marvel crossover (video editing)",
+      "name": "【无cp】用Hamilton打开漫威（4）.mp4",
+      "type": "video/mp4",
+      "src": "media/item-18-cp-Hamilton-4-.mp4"
+    },
+    {
+      "id": 19,
+      "page": "visual",
+      "phase": 2,
+      "title": "Musicals / Écoute chérie (video editing)",
+      "name": "Écoute chérie（音乐剧）.mp4",
+      "type": "video/mp4",
+      "src": "media/item-19-E-coute-che-rie-.mp4"
+    },
+    {
+      "id": 20,
+      "page": "music",
+      "phase": 2,
+      "title": "Age 17, Come From Away backstage",
+      "name": "IMG_0247.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-20-IMG_0247.JPG"
+    },
+    {
+      "id": 21,
+      "page": "music",
+      "phase": 2,
+      "title": "Age 17, after the show",
+      "name": "2516.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-21-2516.JPG"
+    },
+    {
+      "id": 22,
+      "page": "music",
+      "phase": 2,
+      "title": "Age 16, Come From Away preview on deck",
+      "name": "385.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-22-385.JPG"
+    },
+    {
+      "id": 23,
+      "page": "music",
+      "phase": 2,
+      "title": "Age 16, Les Mis on deck",
+      "name": "截屏2026-12-24 15.14.39.png",
+      "type": "image/png",
+      "src": "media/item-23-2026-12-24-15.14.39.png"
+    },
+    {
+      "id": 24,
+      "page": "music",
+      "phase": 2,
+      "title": "Age 17, watching Phantom of the Opera",
+      "name": "IMG_9827.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-24-IMG_9827.JPG"
+    },
+    {
+      "id": 25,
+      "page": "music",
+      "phase": 2,
+      "title": "Age 17, Hamilton preview backstage",
+      "name": "IMG_2939.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-25-IMG_2939.JPG"
+    },
+    {
+      "id": 27,
+      "page": "music",
+      "phase": 1,
+      "title": "Age 9, watching MAMA MIA",
+      "name": "截屏2026-12-24 15.34.46.png",
+      "type": "image/png",
+      "src": "media/item-27-2026-12-24-15.34.46.png"
+    },
+    {
+      "id": 28,
+      "page": "music",
+      "phase": 1,
+      "title": "Age 8, on stage",
+      "name": "906555C1-C4FC-46FE-BF85-CBDCBC900327-3362-000000DDC23579E7_tmp.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-28-906555C1-C4FC-46FE-BF85-CBDCBC900327-3362-000000DDC23579E7_tmp.JPG"
+    },
+    {
+      "id": 29,
+      "page": "music",
+      "phase": 1,
+      "title": "Age 15, on stage",
+      "name": "IMG_0352.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-29-IMG_0352.JPG"
+    },
+    {
+      "id": 30,
+      "page": "music",
+      "phase": 1,
+      "title": "Age 12, taking ABRSM piano exams",
+      "name": "IMG_4653.jpg",
+      "type": "image/jpeg",
+      "src": "media/item-30-IMG_4653.jpg"
+    },
+    {
+      "id": 31,
+      "page": "environment",
+      "phase": 0,
+      "title": "Age 7",
+      "name": "IMG_5116.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-31-IMG_5116.JPG"
+    },
+    {
+      "id": 32,
+      "page": "environment",
+      "phase": 0,
+      "title": "Age 7",
+      "name": "IMG_0412.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-32-IMG_0412.JPG"
+    },
+    {
+      "id": 34,
+      "page": "bridge",
+      "phase": 0,
+      "title": "CCBA 40th Anniversary Friendship Tournament",
+      "name": "20469_1798113495.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-34-20469_1798113495.JPG"
+    },
+    {
+      "id": 35,
+      "page": "bridge",
+      "phase": 1,
+      "title": "a pairs tournament in 2023",
+      "name": "d0f4c5ec6735d0cced478ad5f9ad6fef.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-35-d0f4c5ec6735d0cced478ad5f9ad6fef.JPG"
+    },
+    {
+      "id": 37,
+      "page": "bridge",
+      "phase": 1,
+      "title": "discussing strategy with teammates",
+      "name": "截屏2026-12-24 20.27.13.png",
+      "type": "image/png",
+      "src": "media/item-37-2026-12-24-20.27.13.png"
+    },
+    {
+      "id": 38,
+      "page": "bridge",
+      "phase": 1,
+      "title": "another tournament",
+      "name": "截屏2026-12-24 20.26.33.png",
+      "type": "image/png",
+      "src": "media/item-38-2026-12-24-20.26.33.png"
+    },
+    {
+      "id": 39,
+      "page": "bridge",
+      "phase": 1,
+      "title": "another tournament",
+      "name": "截屏2026-12-24 20.31.23.png",
+      "type": "image/png",
+      "src": "media/item-39-2026-12-24-20.31.23.png"
+    },
+    {
+      "id": 41,
+      "page": "bridge",
+      "phase": 2,
+      "title": "tutoring younger kids",
+      "name": "截屏2026-12-24 20.34.28.png",
+      "type": "image/png",
+      "src": "media/item-41-2026-12-24-20.34.28.png"
+    },
+    {
+      "id": 42,
+      "page": "bridge",
+      "phase": 2,
+      "title": "tutoring younger kids ",
+      "name": "截屏2026-12-24 20.34.36.png",
+      "type": "image/png",
+      "src": "media/item-42-2026-12-24-20.34.36.png"
+    },
+    {
+      "id": 43,
+      "page": "bridge",
+      "phase": 2,
+      "title": "teaching naughty kids",
+      "name": "截屏2026-12-24 20.35.00.png",
+      "type": "image/png",
+      "src": "media/item-43-2026-12-24-20.35.00.png"
+    },
+    {
+      "id": 44,
+      "page": "environment",
+      "phase": 2,
+      "title": "AquaSpectra Explorer - The Conrad Challenge",
+      "name": "5da9955913aa03a53c2988db972c9df3.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-44-5da9955913aa03a53c2988db972c9df3.JPG"
+    },
+    {
+      "id": 46,
+      "page": "environment",
+      "phase": 2,
+      "title": "AquaSpectra Explorer - The Conrad Challenge",
+      "name": "截屏2026-12-24 21.16.01.png",
+      "type": "image/png",
+      "src": "media/item-46-2026-12-24-21.16.01.png"
+    },
+    {
+      "id": 47,
+      "page": "environment",
+      "phase": 2,
+      "title": "The Conrad Challenge awarding ceremony",
+      "name": "IMG_5832.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-47-IMG_5832.JPG"
+    },
+    {
+      "id": 48,
+      "page": "environment",
+      "phase": 2,
+      "title": "Shanghai Roots & Shoots, Volunteer",
+      "name": "IMG_5108.jpg",
+      "type": "image/jpeg",
+      "src": "media/item-48-IMG_5108.jpg"
+    },
+    {
+      "id": 49,
+      "page": "environment",
+      "phase": 1,
+      "title": "Age 9, Silver Birch",
+      "name": "IMG_1896.jpg",
+      "type": "image/jpeg",
+      "src": "media/item-49-IMG_1896.jpg"
+    },
+    {
+      "id": 50,
+      "page": "environment",
+      "phase": 1,
+      "title": "Age 8, Lotus",
+      "name": "IMG_2932.jpg",
+      "type": "image/jpeg",
+      "src": "media/item-50-IMG_2932.jpg"
+    },
+    {
+      "id": 52,
+      "page": "environment",
+      "phase": 1,
+      "title": "Age 7, Bamboo Forest",
+      "name": "截屏2026-12-25 12.41.50.png",
+      "type": "image/png",
+      "src": "media/item-52-2026-12-25-12.41.50.png"
+    },
+    {
+      "id": 53,
+      "page": "environment",
+      "phase": 1,
+      "title": "Age 10, plant photography",
+      "name": "29098F77-EAEB-4E72-AD9A-1BBF802F24B1-35191-00001699E0CFF05E_tmp 2.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-53-29098F77-EAEB-4E72-AD9A-1BBF802F24B1-35191-00001699E0CFF05E_tmp-2.JPG"
+    },
+    {
+      "id": 54,
+      "page": "environment",
+      "phase": 0,
+      "title": "Age 7",
+      "name": "IMG_4942.JPG",
+      "type": "image/jpeg",
+      "src": "media/item-54-IMG_4942.JPG"
+    },
+    {
+      "id": 56,
+      "page": "visual",
+      "phase": 0,
+      "title": "2018.5.19",
+      "name": "截屏2026-12-25 13.04.47.png",
+      "type": "image/png",
+      "src": "media/item-56-2026-12-25-13.04.47.png"
+    }
+  ],
+  "covers": {
+    "bridge": "media/cover-bridge.jpg",
+    "environment": "media/cover-environment.jpg",
+    "music": "media/cover-music.jpg",
+    "visual": "media/cover-visual.png"
+  }
+}
